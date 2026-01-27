@@ -193,6 +193,33 @@ body{
     border-radius: 12px;
 }
 
+.gallery img{
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px #0004;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: #000c;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 3000;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+}
+
 .work {
     padding: 4rem 0;
     background: #fffa;
